@@ -1,0 +1,14 @@
+# Binaries & build artifacts
+/server
+*.exe
+*.out
+
+# Local runtime data & secrets
+data/
+*.tmp
+.env
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
